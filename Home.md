@@ -15,6 +15,8 @@
 * [add-base-to-PrefixMapping](https://github.com/fhircat/jena/tree/add-base-to-PrefixMapping): add BASE to PrefixMapping for use in QueryShapeMap (it already has the prefixes)
 * [add-base-to-PrefixMapping-and-PrefixMap](https://github.com/fhircat/jena/tree/add-base-to-PrefixMapping-and-PrefixMap): add BASE to PrefixMapping and its less fancy cousin PrefixMa[
 
+## visitors
+ShEx visitors are split across three interfaces to cover ShapeExprs, TripleExprs, and NodeConstraints. The name VoidShapeExprVisitor is inspired by the [javaparser Void* visitors](https://github.com/javaparser/javaparser/tree/master/javaparser-core/src/main/java/com/github/javaparser/ast/visitor). We intend to create Modifier* visitors as well. 
 
 ## misc TODO
 ### ericP

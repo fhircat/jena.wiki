@@ -1,4 +1,6 @@
-#jena-shex dev wiki
+jena-shex dev wiki
+---
+A wiki coordinating the update of jena-shex to ShEx 2.2
 
 ## participants
 * [Iovka Boneva](https://github.com/iovka)
